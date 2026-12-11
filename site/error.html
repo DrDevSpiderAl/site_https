@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Страница не найдена — Наша семья</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🏡</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap" rel="stylesheet">
+<style>
+:root{--sky:#E6EEF1;--ink:#1D2B33;--muted:#52646D;--leaf:#4C7656;--sun:#F4C95D;--night:#2B3F4A;
+  --serif:"Literata",Georgia,"Times New Roman",serif;--hand:"Caveat","Segoe Script",cursive}
+*{box-sizing:border-box;margin:0}
+html{background:var(--sky)}
+body{font-family:var(--serif);color:var(--ink);line-height:1.7;font-size:1.0625rem;min-height:100vh;display:flex;flex-direction:column}
+a{color:var(--leaf);text-underline-offset:.25em}
+a:focus-visible{outline:3px solid var(--sun);outline-offset:3px;border-radius:2px}
+.wrap{width:min(1080px,100% - 3rem);margin-inline:auto}
+header{padding:1.75rem 0}
+.mark{font-family:var(--hand);font-size:1.75rem;color:var(--leaf);text-decoration:none}
+main{flex:1;display:grid;grid-template-columns:1.1fr .9fr;gap:3rem;align-items:center;padding:2rem 0 4rem}
+.code{font-family:var(--hand);font-size:2rem;color:var(--leaf);line-height:1;margin-bottom:.75rem}
+h1{font-weight:600;font-size:clamp(2.2rem,5vw,3.5rem);line-height:1.1;letter-spacing:-.02em;margin-bottom:1.25rem}
+p{max-width:32rem;color:var(--muted);margin-bottom:1.75rem}
+.btn{display:inline-block;background:var(--leaf);color:#fff;text-decoration:none;padding:.75rem 1.5rem;border-radius:999px;font-weight:600}
+.btn:hover{background:#3E6347}
+.btn:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+svg{width:100%;height:auto;display:block}
+.roof{fill:var(--leaf)}.wall{fill:var(--night)}.door{fill:var(--leaf)}.ground{stroke:var(--ink);stroke-width:2;stroke-linecap:round}
+.off{fill:#3C5461}.on{fill:var(--sun)}
+footer{border-top:1px solid #B9C9D0;padding:1.5rem 0 2rem;color:var(--muted);font-size:.95rem}
+@media (max-width:760px){main{grid-template-columns:1fr;gap:2rem}main svg{max-width:300px}}
+</style>
+</head>
+<body>
+<header class="wrap"><a class="mark" href="/">Наша семья</a></header>
+
+<main class="wrap">
+  <div>
+    <div class="code">Ошибка 404</div>
+    <h1>Здесь никого нет дома</h1>
+    <p>Страницы по этому адресу не существует: её могли переместить или адрес введён с опечаткой. Проверьте ссылку или вернитесь на главную.</p>
+    <a class="btn" href="/">Вернуться на главную</a>
+  </div>
+  <svg viewBox="0 0 320 270" role="img" aria-label="Дом с тёмными окнами, свет горит только в одном">
+    <rect class="wall" x="50" y="110" width="220" height="130"/>
+    <rect class="roof" x="205" y="60" width="26" height="55"/>
+    <polygon class="roof" points="30,115 160,25 290,115"/>
+    <rect class="off" x="75" y="140" width="52" height="52" rx="3"/>
+    <rect class="off" x="193" y="140" width="52" height="52" rx="3"/>
+    <rect class="on" x="140" y="62" width="40" height="34" rx="3"/>
+    <rect class="door" x="140" y="170" width="40" height="70" rx="3"/>
+    <circle cx="171" cy="208" r="2.5" fill="#F4C95D"/>
+    <line class="ground" x1="10" y1="241" x2="310" y2="241"/>
+  </svg>
+</main>
+
+<footer class="wrap">
+  Нужна помощь? <a href="mailto:alexx7_89@mail.ru">alexx7_89@mail.ru</a>
+</footer>
+</body>
+</html>
